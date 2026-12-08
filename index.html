@@ -1154,7 +1154,96 @@
     }
 
     /* =========================================================================
-       SLIDE 08 — CONTACT CLOSING CTA (#2a2d33 + #0a0a0a Footer)
+       SLIDE 08 — EDUCATION & LECTURE (Teaching record, 2017 — 2026)
+       ========================================================================= */
+    .edu-body {
+      padding: 28px var(--pad-x) 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .edu-table {
+      border-top: 1px solid var(--hairline);
+    }
+
+    .edu-row {
+      display: grid;
+      grid-template-columns: 168px 1.02fr 1.28fr;
+      gap: 26px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .edu-period {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .edu-main {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .edu-org {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .edu-role {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .edu-desc {
+      font-size: 13px;
+      line-height: 1.62;
+      color: var(--ink-muted);
+    }
+
+    .edu-desc strong {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .edu-topics {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 12px;
+    }
+
+    .edu-topic {
+      display: inline-flex;
+      align-items: center;
+      height: 30px;
+      padding: 0 14px;
+      border: 1px solid var(--hairline-soft);
+      border-radius: var(--r-full);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    /* =========================================================================
+       SLIDE 09 — CONTACT CLOSING CTA (#2a2d33 + #0a0a0a Footer)
        ========================================================================= */
     .contact-body {
       padding: 34px var(--pad-x) 28px;
@@ -1561,7 +1650,7 @@
   </style>
   <!-- ===== Search engine metadata (SEO) ===== -->
   <meta name="description" content="문준영 감독은 1998년 방송 연출로 데뷔해 27년간 국가 공식행사 미디어 총감독, 국제박람회 개·폐막식 미디어아트, 기업 브랜드 필름, 공식 다큐멘터리를 총괄해 온 영상감독입니다. 현재 주식회사 아미콘텐츠 대표이사로서 기획부터 현장 연출까지 원스톱 프로덕션을 이끌고 있습니다." />
-  <meta name="keywords" content="문준영, 문준영 감독, 아미콘텐츠, 총괄 기획자, 영상감독" />
+  <meta name="keywords" content="문준영, 문준영 감독, 아미콘텐츠, 총괄 기획자, 영상감독, 영상편집 강의, 영상제작 교육, 유튜브 제작 강의" />
   <meta name="author" content="문준영" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://mjy8176-hue.github.io/moon-junyoung/" />
@@ -1583,7 +1672,11 @@
     "jobTitle": "영상감독 · (주)아미콘텐츠 대표이사",
     "url": "https://mjy8176-hue.github.io/moon-junyoung/",
     "worksFor": { "@type": "Organization", "name": "주식회사 아미콘텐츠", "url": "https://mjy8176-hue.github.io/armicontents/" },
-    "knowsAbout": ["영상 연출", "미디어아트", "국가 공식행사 미디어 총감독", "다큐멘터리", "브랜드 필름", "축제 기획"]
+    "knowsAbout": ["영상 연출", "미디어아트", "국가 공식행사 미디어 총감독", "다큐멘터리", "브랜드 필름", "축제 기획", "영상편집 강의", "유튜브 제작 교육"],
+    "hasOccupation": {
+      "@type": "Occupation",
+      "name": "영상감독 · 영상편집 강의"
+    }
   }
   </script>
 </head>
@@ -1607,7 +1700,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">CAREER 27 YRS · 1998–2026</span>
-            <span class="mono-label hud-accent">16:9 DECK · 01/08</span>
+            <span class="mono-label hud-accent">16:9 DECK · 01/09</span>
           </div>
         </header>
 
@@ -1669,7 +1762,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">MOON JUN-YOUNG</span>
-            <span class="mono-label hud-accent">02 / 08</span>
+            <span class="mono-label hud-accent">02 / 09</span>
           </div>
         </header>
 
@@ -1730,9 +1823,9 @@
                 <span class="career-note">대기업 CF · 와이드 3면 영상 총괄</span>
               </div>
               <div class="career-row">
-                <span class="career-year">2017</span>
-                <span class="career-org">고용노동부 산하 직업훈련원 영상제작 교수</span>
-                <span class="career-note">현장 중심 영상제작 강의 · 후학 양성</span>
+                <span class="career-year">2017–2025</span>
+                <span class="career-org">㈜주경야독 전임강사</span>
+                <span class="career-note">영상편집 강의 · 현장 중심 후학 양성</span>
               </div>
               <div class="career-row">
                 <span class="career-year">2019</span>
@@ -1772,7 +1865,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">NATIONAL · EXPO · DOCU · OLYMPIC</span>
-            <span class="mono-label hud-accent">03 / 08</span>
+            <span class="mono-label hud-accent">03 / 09</span>
           </div>
         </header>
 
@@ -1905,7 +1998,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">CORPORATE · CF · PUBLIC</span>
-            <span class="mono-label hud-accent">04 / 08</span>
+            <span class="mono-label hud-accent">04 / 09</span>
           </div>
         </header>
 
@@ -1938,7 +2031,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">MEDIA ART · NATIONAL · DOCU</span>
-            <span class="mono-label hud-accent">05 / 08</span>
+            <span class="mono-label hud-accent">05 / 09</span>
           </div>
         </header>
 
@@ -1971,7 +2064,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">ART &amp; MEDIA CONTENTS</span>
-            <span class="mono-label hud-accent">06 / 08</span>
+            <span class="mono-label hud-accent">06 / 09</span>
           </div>
         </header>
 
@@ -2053,7 +2146,7 @@
           </div>
           <div class="hud-group">
             <span class="mono-label">ONE-STOP PRODUCTION</span>
-            <span class="mono-label hud-accent">07 / 08</span>
+            <span class="mono-label hud-accent">07 / 09</span>
           </div>
         </header>
 
@@ -2143,22 +2236,86 @@
         <footer class="phase-strip">
           <span class="phase-cell">SYSTEM/<strong>END-TO-END DIRECTION</strong></span>
           <span class="phase-cell">QUALITY/<strong>BROADCAST &amp; STAGE GRADE</strong></span>
+          <span class="phase-cell">NEXT/<strong>EDUCATION &amp; LECTURE</strong></span>
+        </footer>
+      </section>
+
+      <!-- =====================================================================
+           SLIDE 08 — EDUCATION & LECTURE (Teaching & Training Record)
+           ===================================================================== -->
+      <section class="slide theme-soft" data-title="08 / EDUCATION &amp; LECTURE" data-theme="dark">
+        <header class="hud-top">
+          <div class="hud-group">
+            <span class="mono-label"><span class="hud-accent">008</span> / EDUCATION &amp; LECTURE</span>
+            <span class="mono-label">TEACHING &amp; TRAINING RECORD</span>
+          </div>
+          <div class="hud-group">
+            <span class="mono-label">EDIT · YOUTUBE · PROMOTION FILM</span>
+            <span class="mono-label hud-accent">08 / 09</span>
+          </div>
+        </header>
+
+        <div class="edu-body">
+          <div class="slide-head-row">
+            <div>
+              <div class="mono-label hud-accent" style="margin-bottom:4px;">TEACHING PRACTICE</div>
+              <h2 class="h2" style="font-size:38px;">EDUCATION <span style="color:var(--accent);">&amp; LECTURE</span></h2>
+            </div>
+            <span class="mono-label">VOCATIONAL TRAINING · YOUTH MEDIA EDUCATION · 2017 — 2026</span>
+          </div>
+
+          <div class="edu-table">
+            <div class="edu-row">
+              <span class="edu-period">2017.03 — 2025.07</span>
+              <div class="edu-main">
+                <span class="edu-org">㈜주경야독</span>
+                <span class="edu-role">전임강사 · 영상편집</span>
+              </div>
+              <div class="edu-desc">
+                <strong>영상편집 강의</strong>
+                전임강사로 영상편집 강의를 맡아 8년 4개월간 편집 실무를 가르쳤습니다.
+              </div>
+            </div>
+            <div class="edu-row">
+              <span class="edu-period">2026.10</span>
+              <div class="edu-main">
+                <span class="edu-org">경기도 문화예술교육 기회 확산 사업</span>
+                <span class="edu-role">연출 및 강의</span>
+              </div>
+              <div class="edu-desc">
+                <strong>홍보영상 제작 · 청소년 유튜브 제작 편집 강의</strong>
+                홍보영상 제작과 청소년 유튜브 제작·편집 강의를 연출과 강의로 함께 진행했습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-topics">
+            <span class="mono-label" style="margin-right:6px;">LECTURE TOPICS</span>
+            <span class="edu-topic">영상편집 실무</span>
+            <span class="edu-topic">유튜브 제작 · 편집</span>
+            <span class="edu-topic">홍보영상 제작</span>
+          </div>
+        </div>
+
+        <footer class="phase-strip">
+          <span class="phase-cell">SINCE/<strong>2017 ㈜주경야독</strong></span>
+          <span class="phase-cell">FIELD/<strong>EDIT &amp; YOUTUBE</strong></span>
           <span class="phase-cell">NEXT/<strong>CONTACT &amp; BRIEF</strong></span>
         </footer>
       </section>
 
       <!-- =====================================================================
-           SLIDE 08 — CONTACT CLOSING CTA (#2a2d33 + Underline Form + #0a0a0a Footer)
+           SLIDE 09 — CONTACT CLOSING CTA (#2a2d33 + Underline Form + #0a0a0a Footer)
            ===================================================================== -->
-      <section class="slide theme-closing" data-title="08 / CONTACT · START A PROJECT" data-theme="dark">
+      <section class="slide theme-closing" data-title="09 / CONTACT · START A PROJECT" data-theme="dark">
         <header class="hud-top">
           <div class="hud-group">
-            <span class="mono-label"><span class="hud-accent">008</span> / CONTACT &amp; BRIEF</span>
+            <span class="mono-label"><span class="hud-accent">009</span> / CONTACT &amp; BRIEF</span>
             <span class="mono-label">DIRECT LINE TO DIRECTOR</span>
           </div>
           <div class="hud-group">
             <span class="mono-label hud-accent">AVAILABLE FOR 2026</span>
-            <span class="mono-label">08 / 08</span>
+            <span class="mono-label">09 / 09</span>
           </div>
         </header>
 
@@ -2170,7 +2327,7 @@
             </div>
 
             <p class="contact-sub">
-              국가 공식행사 미디어 총감독, 개·폐막식 미디어아트, 기업 홍보영상 및 다큐멘터리 연출 문의를 받습니다. 기획 초기 단계의 자문과 제안 협업도 편하게 연락해 주세요.
+              국가 공식행사 미디어 총감독, 개·폐막식 미디어아트, 기업 홍보영상 및 다큐멘터리 연출 문의를 받습니다. 영상편집·유튜브 제작 교육과 강의 협업 문의도 환영합니다. 기획 초기 단계의 자문과 제안 협업도 편하게 연락해 주세요.
             </p>
 
             <div class="contact-card-strip">
@@ -2241,7 +2398,7 @@
         <footer class="phase-strip">
           <span class="phase-cell"><strong>MOON JUN-YOUNG</strong> · ART &amp; MEDIA CONTENTS</span>
           <span class="phase-cell">ARMICONTENTS CO., LTD. · YONGIN, KOREA</span>
-          <span class="phase-cell">© 2026 ALL RIGHTS RESERVED · <strong>08 / 08</strong></span>
+          <span class="phase-cell">© 2026 ALL RIGHTS RESERVED · <strong>09 / 09</strong></span>
         </footer>
       </section>
     </div>
@@ -2250,7 +2407,7 @@
   <!-- Slim Deck Controls HUD (Hidden on Print) -->
   <div id="hud" role="toolbar" aria-label="16:9 슬라이드 컨트롤">
     <button type="button" class="hud-btn" onclick="prevSlide()" title="이전 슬라이드 (←)">← PREV</button>
-    <div class="hud-counter"><span id="hud-cur">01</span> / 08</div>
+    <div class="hud-counter"><span id="hud-cur">01</span> / 09</div>
     <button type="button" class="hud-btn" onclick="nextSlide()" title="다음 슬라이드 (→)">NEXT →</button>
     <div class="hud-sep"></div>
     <button type="button" class="hud-btn" onclick="toggleOverview()" title="슬라이드 개요 (G)">GRID [G]</button>
