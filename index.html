@@ -1168,15 +1168,19 @@
       flex: 1;
       display: flex;
       flex-direction: column;
-      border-top: 1px solid var(--hairline);
+      justify-content: center;
     }
 
     .edu-row {
-      flex: 1;
       display: grid;
       grid-template-columns: 168px 1.02fr 1.28fr;
       gap: 26px;
       align-items: center;
+      padding: 26px 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .edu-row:last-child {
       border-bottom: 1px solid var(--hairline);
     }
 
